@@ -16,7 +16,11 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from Mpesa import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('', views.home, name='home'),
+    path('accesstoken/', views.get_access_token, name='get_access_token'), 
+    path('stkpush/', views.initiate_stk_push, name='initiate_stk_push'),
 ]
