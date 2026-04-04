@@ -1,3 +1,6 @@
+__pycache__/
+*.pyc
+*.json
 venv/
 
 "CheckoutRequestID": "ws_CO_191220191020363925",
