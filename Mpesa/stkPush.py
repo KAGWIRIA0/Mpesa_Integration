@@ -15,16 +15,16 @@ def initiate_stk_push(request):
         access_token = access_token_json.get('access_token')
 
         if access_token:
-            amount = "1"
-            phone = "254790535016"
-            passkey = "bfb279f9aa9bdbcf158e97dd71a467cd2e0c893059b10f78e6b72ada1ed2c919"
-            business_short_code = '174379'
-            process_request_url = 'https://sandbox.safaricom.co.ke/mpesa/stkpush/v1/processrequest'
-            callback_url = "https://mydomain.com/mpesa-express-simulate/"
+            amount = ""
+            phone = ""
+            passkey = ""
+            business_short_code = ''
+            process_request_url = ''
+            callback_url = ""
             timestamp = datetime.now().strftime('%Y%m%d%H%M%S')
             password = base64.b64encode((business_short_code + passkey + timestamp).encode()).decode()
             party_a = phone
-            party_b = '174379'
+            party_b = ''
             account_reference = 'Test'
             transaction_desc = 'Test'
 

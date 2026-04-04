@@ -2,8 +2,8 @@ import requests
 from django.http import JsonResponse
 
 def get_access_token(request):
-    consumer_key = "aRdA8OQj3ulkcFNaAw6MeYsmghVZaYQMbU2XcxD1108TA61Z"
-    consumer_secret = "YVb9rdoUHiorRXC1k4UEJ3oJje5AsJWHbZTIjBltQVx6kvDaNt8G4AtfcUAEffbU"
+    consumer_key = ""
+    consumer_secret = ""
     access_token_url = "https://sandbox.safaricom.co.ke/oauth/v1/generate?grant_type=client_credentials"
     
     headers = {'Content-Type': 'application/json'}
